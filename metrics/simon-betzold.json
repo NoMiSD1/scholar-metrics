@@ -3,10 +3,10 @@
   "slug": "simon-betzold",
   "name": "Simon Betzold",
   "scholar_id": "YXmK2hcAAAAJ",
-  "citations": 1582,
+  "citations": 1587,
   "hindex": 20,
   "i10index": 24,
-  "updated": "2026-11-26",
+  "updated": "2026-11-30",
   "citations_by_year": [
     {
       "year": 2017,
@@ -46,12 +46,12 @@
     },
     {
       "year": 2026,
-      "citations": 228
+      "citations": 233
     }
   ],
   "metrics_since": {
     "year": 2021,
-    "citations": 1203,
+    "citations": 1208,
     "hindex": 19,
     "i10index": 22
   },
@@ -216,7 +216,7 @@
       "cited_by": {
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12939651973548140553",
         "cites_id": "12939651973548140553",
-        "value": 38
+        "value": 39
       }
     },
     {
@@ -242,7 +242,7 @@
       "cited_by": {
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7400821725118570454",
         "cites_id": "7400821725118570454",
-        "value": 35
+        "value": 36
       }
     },
     {
@@ -281,7 +281,7 @@
       "cited_by": {
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11788227964068867689",
         "cites_id": "11788227964068867689",
-        "value": 27
+        "value": 28
       }
     },
     {
@@ -339,8 +339,8 @@
   ],
   "public_access": {
     "link": "https://scholar.google.com/citations?view_op=list_mandates&hl=en&user=YXmK2hcAAAAJ",
-    "available": 28,
-    "not_available": 5
+    "available": 29,
+    "not_available": 4
   },
   "coauthors": [
     {
@@ -352,20 +352,20 @@
       "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=ZVggr60AAAAJ&citpid=3"
     },
     {
-      "name": "Christian Schneider",
-      "link": "https://scholar.google.com/citations?user=MVBrWhQAAAAJ&hl=en",
-      "author_id": "MVBrWhQAAAAJ",
-      "affiliations": "Carl von Ossietzky Universität Oldenburg",
-      "email": "Verified email at uol.de",
-      "thumbnail": "https://scholar.google.com/citations/images/avatar_scholar_56.png"
-    },
-    {
       "name": "Sebastian Klembt",
       "link": "https://scholar.google.com/citations?user=tV9DL7UAAAAJ&hl=en",
       "author_id": "tV9DL7UAAAAJ",
       "affiliations": "Technische Physik, University of Würzburg, Germany",
       "email": "Verified email at physik.uni-wuerzburg.de",
       "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=tV9DL7UAAAAJ&citpid=3"
+    },
+    {
+      "name": "Christian Schneider",
+      "link": "https://scholar.google.com/citations?user=MVBrWhQAAAAJ&hl=en",
+      "author_id": "MVBrWhQAAAAJ",
+      "affiliations": "Carl von Ossietzky Universität Oldenburg",
+      "email": "Verified email at uol.de",
+      "thumbnail": "https://scholar.google.com/citations/images/avatar_scholar_56.png"
     },
     {
       "name": "Oliver Iff",
