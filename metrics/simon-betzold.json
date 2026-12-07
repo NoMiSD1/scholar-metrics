@@ -3,10 +3,10 @@
   "slug": "simon-betzold",
   "name": "Simon Betzold",
   "scholar_id": "YXmK2hcAAAAJ",
-  "citations": 1587,
+  "citations": 1591,
   "hindex": 20,
   "i10index": 24,
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "citations_by_year": [
     {
       "year": 2017,
@@ -34,7 +34,7 @@
     },
     {
       "year": 2023,
-      "citations": 177
+      "citations": 178
     },
     {
       "year": 2024,
@@ -42,16 +42,16 @@
     },
     {
       "year": 2025,
-      "citations": 220
+      "citations": 219
     },
     {
       "year": 2026,
-      "citations": 233
+      "citations": 237
     }
   ],
   "metrics_since": {
     "year": 2021,
-    "citations": 1208,
+    "citations": 1212,
     "hindex": 19,
     "i10index": 22
   },
@@ -86,7 +86,7 @@
       "cited_by": {
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9130626029594451057",
         "cites_id": "9130626029594451057",
-        "value": 337
+        "value": 338
       }
     },
     {
@@ -259,6 +259,19 @@
       }
     },
     {
+      "title": "Observation of Kardar-Parisi-Zhang universal scaling in two dimensions",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=YXmK2hcAAAAJ&citation_for_view=YXmK2hcAAAAJ:R3hNpaxXUhUC",
+      "citation_id": "YXmK2hcAAAAJ:R3hNpaxXUhUC",
+      "authors": "S Widmann, S Dam, J Düreth, CG Mayer, R Daviet, CP Zelle, D Laibacher, ...",
+      "publication": "Science 392 (6794), 221-224, 2026",
+      "year": 2026,
+      "cited_by": {
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11788227964068867689",
+        "cites_id": "11788227964068867689",
+        "value": 30
+      }
+    },
+    {
       "title": "Optical properties of circular Bragg gratings with labyrinth geometry to enable electrical contacts",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=YXmK2hcAAAAJ&citation_for_view=YXmK2hcAAAAJ:M3ejUd6NZC8C",
       "citation_id": "YXmK2hcAAAAJ:M3ejUd6NZC8C",
@@ -269,19 +282,6 @@
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16374994791114582292,9047520857332211320",
         "cites_id": "16374994791114582292,9047520857332211320",
         "value": 29
-      }
-    },
-    {
-      "title": "Observation of Kardar-Parisi-Zhang universal scaling in two dimensions",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=YXmK2hcAAAAJ&citation_for_view=YXmK2hcAAAAJ:R3hNpaxXUhUC",
-      "citation_id": "YXmK2hcAAAAJ:R3hNpaxXUhUC",
-      "authors": "S Widmann, S Dam, J Düreth, CG Mayer, R Daviet, CP Zelle, D Laibacher, ...",
-      "publication": "Science 392 (6794), 221-224, 2026",
-      "year": 2026,
-      "cited_by": {
-        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11788227964068867689",
-        "cites_id": "11788227964068867689",
-        "value": 28
       }
     },
     {
