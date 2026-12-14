@@ -3,10 +3,10 @@
   "slug": "simon-betzold",
   "name": "Simon Betzold",
   "scholar_id": "YXmK2hcAAAAJ",
-  "citations": 1591,
+  "citations": 1592,
   "hindex": 20,
   "i10index": 24,
-  "updated": "2026-12-10",
+  "updated": "2026-12-14",
   "citations_by_year": [
     {
       "year": 2017,
@@ -22,11 +22,11 @@
     },
     {
       "year": 2020,
-      "citations": 138
+      "citations": 141
     },
     {
       "year": 2021,
-      "citations": 169
+      "citations": 166
     },
     {
       "year": 2022,
@@ -38,20 +38,20 @@
     },
     {
       "year": 2024,
-      "citations": 204
+      "citations": 210
     },
     {
       "year": 2025,
-      "citations": 219
+      "citations": 213
     },
     {
       "year": 2026,
-      "citations": 237
+      "citations": 238
     }
   ],
   "metrics_since": {
     "year": 2021,
-    "citations": 1212,
+    "citations": 1210,
     "hindex": 19,
     "i10index": 22
   },
@@ -86,7 +86,7 @@
       "cited_by": {
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9130626029594451057",
         "cites_id": "9130626029594451057",
-        "value": 338
+        "value": 339
       }
     },
     {
@@ -116,11 +116,11 @@
       }
     },
     {
-      "title": "Purcell-Enhanced Single Photon Source Based on a Deterministically Placed WSe2 Monolayer Quantum Dot in a Circular Bragg Grating Cavity",
+      "title": "Purcell–enhanced single photon source based on a deterministically placed WSe2 monolayer quantum dot in a circular Bragg grating cavity",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=YXmK2hcAAAAJ&citation_for_view=YXmK2hcAAAAJ:KlAtU1dfN6UC",
       "citation_id": "YXmK2hcAAAAJ:KlAtU1dfN6UC",
       "authors": "O Iff, Q Buchinger, M Moczała-Dusanowska, M Kamp, S Betzold, ...",
-      "publication": "Nano letters 21 (11), 4715-4720, 2021",
+      "publication": "Nano letters 21 (11), 4715, 2021",
       "year": 2021,
       "cited_by": {
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10521015209057751264",
